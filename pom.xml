@@ -90,7 +90,7 @@
 		<scijava.jvm.version>21</scijava.jvm.version>
 		<scijava.jvm.build.version>[21,)</scijava.jvm.build.version>
 
-		<appose.version>0.12.1-SNAPSHOT</appose.version>
+		<appose.version>0.13.0-SNAPSHOT</appose.version>
 		<enforcer.skip>true</enforcer.skip>
 	</properties>
 
