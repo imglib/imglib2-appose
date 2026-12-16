@@ -87,6 +87,10 @@
 		<license.organizationName>ImgLib2 authors</license.organizationName>
 		<license.copyrightOwners>Tobias Pietzsch and Curtis Rueden.</license.copyrightOwners>
 
+		<!-- Use Java 21. -->
+		<scijava.jvm.version>21</scijava.jvm.version>
+		<scijava.jvm.build.version>[21,)</scijava.jvm.build.version>
+
 		<appose.version>0.13.0</appose.version>
 	</properties>
 
